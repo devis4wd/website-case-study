@@ -182,7 +182,7 @@ This project was designed with long-term sustainability in mind, balancing visib
 
 ### Performance
 
-![Lighthouse performance audit](assets/vmedica-performance-new.jpg)
+![Lighthouse performance audit](assets/vmedica-performance-new-2.jpg)
 
 - Optimized media handling with custom image sizes
 - Self-hosted fonts to reduce external dependencies
